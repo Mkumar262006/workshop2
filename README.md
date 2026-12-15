@@ -92,4 +92,5 @@ cap.release()
 
 ```
 ## output
-<img width="1143" height="726" alt="image" src="https://github.com/user-attachments/assets/243a608d-3542-4156-b55e-5923844492e5" />
+<img width="680" height="485" alt="image" src="https://github.com/user-attachments/assets/8a8cb067-c1d3-47b6-b0bd-d0413c8fd6d5" />
+
